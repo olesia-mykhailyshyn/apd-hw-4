@@ -1,0 +1,1027 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project Catinder.xcodeproj -scheme Catinder -destination "platform=iOS Simulator,name=iPhone 17" -derivedDataPath /tmp/catinder-derived -parallel-testing-enabled NO test
+
+2026-11-28 17:10:34.587 xcodebuild[97756:20810067] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'CatinderUITests' in project 'Catinder'
+        ➜ Explicit dependency on target 'Catinder' in project 'Catinder'
+    Target 'CatinderTests' in project 'Catinder'
+        ➜ Explicit dependency on target 'Catinder' in project 'Catinder'
+    Target 'Catinder' in project 'Catinder' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 2c69d47ebab1c4b179a0f86773c4cf33
+Build description path: /tmp/catinder-derived/Build/Intermediates.noindex/XCBuildData/2c69d47ebab1c4b179a0f86773c4cf33.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /tmp/catinder-derived/SDKStatCaches.noindex/iphonesimulator26.5-23F73-6cfe768891a92b912361537c460fe42b.sdkstatcache
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4/Catinder.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /tmp/catinder-derived/SDKStatCaches.noindex/iphonesimulator26.5-23F73-6cfe768891a92b912361537c460fe42b.sdkstatcache
+
+MkDir /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    /bin/mkdir -p /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest
+
+MkDir /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    /bin/mkdir -p /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks
+
+MkDir /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    /bin/mkdir -p /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns
+
+ProcessProductPackaging "" /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder.app-Simulated.xcent (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "J7L932AAKW.org.kse.Catinder";
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder.app-Simulated.xcent
+
+ProcessProductPackagingDER /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder.app-Simulated.xcent /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder.app-Simulated.xcent.der (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    /usr/bin/derq query -f xml -i /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder.app-Simulated.xcent -o /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder.app-Simulated.xcent.der --raw
+
+ProcessInfoPlistFile /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Info.plist /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/empty-Catinder.plist (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-infoPlistUtility /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/empty-Catinder.plist -producttype com.apple.product-type.application -genpkginfo /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -o /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Info.plist
+
+Copy /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks/XCTestCore.framework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks
+
+Copy /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks
+
+Copy /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks/XCTestSupport.framework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks
+
+Copy /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks/Testing.framework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks
+
+Copy /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks/XCTest.framework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks
+
+Copy /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks/XCUIAutomation.framework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks
+
+Copy /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks/XCUnit.framework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks
+
+Copy /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks
+
+Copy /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks/libXCTestBundleInject.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestBundleInject.dylib (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestBundleInject.dylib /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks
+
+Ld /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder.debug.dylib normal (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios18.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/tmp/catinder-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/catinder-derived/Build/Products/Debug-iphonesimulator -F/tmp/catinder-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/catinder-derived/Build/Products/Debug-iphonesimulator -filelist /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Objects-normal/arm64/Catinder.LinkFileList -install_name @rpath/Catinder.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Objects-normal/arm64/Catinder_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Objects-normal/arm64/Catinder_dependency_info.dat -fobjc-link-runtime -fprofile-instr-generate -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Objects-normal/arm64/Catinder.swiftmodule @/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Objects-normal/arm64/Catinder-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder.debug.dylib
+
+SwiftDriver CatinderTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CatinderTests -Onone @/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios18.0-simulator -g -module-cache-path /tmp/catinder-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/catinder-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/catinder-derived/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/catinder-derived/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/catinder-derived/SDKStatCaches.noindex/iphonesimulator26.5-23F73-6cfe768891a92b912361537c460fe42b.sdkstatcache -output-file-map /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/catinder-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/catinder-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/catinder-derived/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/catinder-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-generated-files.hmap -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-own-target-headers.hmap -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-project-headers.hmap -Xcc -I/tmp/catinder-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/DerivedSources/arm64 -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests-Swift.h -working-directory /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4 -experimental-emit-module-separately -disable-cmo
+
+ConstructStubExecutorLinkFileList /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder-ExecutorLinkFileList-normal-arm64.txt (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    construct-stub-executor-link-file-list /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'Catinder' from project 'Catinder')
+
+Ld /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder normal (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios18.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/tmp/catinder-derived/Build/Products/Debug-iphonesimulator -F/tmp/catinder-derived/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder-ExecutorLinkFileList-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder.app-Simulated.xcent.der /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder
+
+CopySwiftLibs /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder.debug.dylib --scan-folder /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks --scan-folder /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns --scan-folder /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/SystemExtensions --scan-folder /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Catinder --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F42 --platform-family iOS --deployment-target 18.0 --bundle-identifier org.kse.Catinder --output /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app --target-triple arm64-apple-ios18.0-simulator --binary-file /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder --dependency-file /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Objects-normal/arm64/Catinder_dependency_info.dat --stringsdata-file /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Objects-normal/arm64/Catinder.SwiftFileList --metadata-file-list /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder.DependencyMetadataFileList --static-metadata-file-list /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Catinder.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/Catinder.build/Objects-normal/arm64/Catinder.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-11-28 17:10:35.985 appintentsmetadataprocessor[97797:20810284] Starting appintentsmetadataprocessor export
+2026-11-28 17:10:35.986 appintentsmetadataprocessor[97797:20810284] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+SwiftDriver\ Compilation CatinderTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CatinderTests -Onone @/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios18.0-simulator -g -module-cache-path /tmp/catinder-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/catinder-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/catinder-derived/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/catinder-derived/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/catinder-derived/SDKStatCaches.noindex/iphonesimulator26.5-23F73-6cfe768891a92b912361537c460fe42b.sdkstatcache -output-file-map /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/catinder-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/catinder-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/catinder-derived/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/catinder-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-generated-files.hmap -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-own-target-headers.hmap -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-project-headers.hmap -Xcc -I/tmp/catinder-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/DerivedSources/arm64 -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests-Swift.h -working-directory /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4 -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ CatinderTests (in target 'CatinderTests' from project 'Catinder')
+
+EmitSwiftModule normal arm64 (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    
+/Users/olesiamykhailyshyn/Documents/KSE/SE250 Apple Platform Development/apd-hw-4/CatinderTests/TestDoubles.swift:47:41: warning: main actor-isolated class property 'cats' can not be referenced from a nonisolated context; this is an error in the Swift 6 language mode
+    static let milo = FixtureCatService.cats[0]
+                                        ^
+Catinder.FixtureCatService.cats:2:31: note: class property declared here
+@MainActor internal class let cats: [Catinder.Cat]}
+                              ^
+/Users/olesiamykhailyshyn/Documents/KSE/SE250 Apple Platform Development/apd-hw-4/CatinderTests/TestDoubles.swift:48:41: warning: main actor-isolated class property 'cats' can not be referenced from a nonisolated context; this is an error in the Swift 6 language mode
+    static let luna = FixtureCatService.cats[1]
+                                        ^
+Catinder.FixtureCatService.cats:2:31: note: class property declared here
+@MainActor internal class let cats: [Catinder.Cat]}
+                              ^
+/Users/olesiamykhailyshyn/Documents/KSE/SE250 Apple Platform Development/apd-hw-4/CatinderTests/TestDoubles.swift:49:40: warning: main actor-isolated class property 'cats' can not be referenced from a nonisolated context; this is an error in the Swift 6 language mode
+    static let leo = FixtureCatService.cats[2]
+                                       ^
+Catinder.FixtureCatService.cats:2:31: note: class property declared here
+@MainActor internal class let cats: [Catinder.Cat]}
+                              ^
+
+ProcessInfoPlistFile /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/Info.plist /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/empty-CatinderTests.plist (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-infoPlistUtility /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/empty-CatinderTests.plist -producttype com.apple.product-type.bundle.unit-test -expandbuildsettings -format binary -platform iphonesimulator -o /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for CatinderTests (in target 'CatinderTests' from project 'Catinder')
+
+SwiftDriver\ Compilation\ Requirements CatinderTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name CatinderTests -Onone @/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios18.0-simulator -g -module-cache-path /tmp/catinder-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/catinder-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/catinder-derived/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/catinder-derived/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/catinder-derived/SDKStatCaches.noindex/iphonesimulator26.5-23F73-6cfe768891a92b912361537c460fe42b.sdkstatcache -output-file-map /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/catinder-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/catinder-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/catinder-derived/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/catinder-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-generated-files.hmap -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-own-target-headers.hmap -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests-project-headers.hmap -Xcc -I/tmp/catinder-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/DerivedSources/arm64 -Xcc -I/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests-Swift.h -working-directory /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4 -experimental-emit-module-separately -disable-cmo
+
+Copy /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/CatinderTests.swiftmodule/arm64-apple-ios-simulator.abi.json /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.abi.json (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.abi.json /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/CatinderTests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Ld /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/CatinderTests normal (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios18.0-simulator -bundle -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/tmp/catinder-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/catinder-derived/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/tmp/catinder-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/catinder-derived/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -filelist /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -bundle_loader /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder -Xlinker -object_path_lto -Xlinker /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests_dependency_info.dat -fobjc-link-runtime -fprofile-instr-generate -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.swiftmodule @/tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/CatinderTests
+
+CopySwiftLibs /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/CatinderTests --scan-folder /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/Frameworks --scan-folder /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/PlugIns --scan-folder /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/SystemExtensions --scan-folder /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name CatinderTests --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F42 --platform-family iOS --deployment-target 18.0 --bundle-identifier org.kse.CatinderTests --output /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest --target-triple arm64-apple-ios18.0-simulator --binary-file /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/CatinderTests --dependency-file /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests_dependency_info.dat --stringsdata-file /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.SwiftFileList --metadata-file-list /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests.DependencyMetadataFileList --static-metadata-file-list /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/Objects-normal/arm64/CatinderTests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-11-28 17:10:36.380 appintentsmetadataprocessor[97811:20810359] Starting appintentsmetadataprocessor export
+2026-11-28 17:10:36.381 appintentsmetadataprocessor[97811:20810359] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/Info.plist --temp-dir-path /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/ssu --bundle-id org.kse.CatinderTests --product-path /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest --extracted-metadata-path /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/Metadata.appintents --metadata-file-list /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderTests.build/CatinderTests.DependencyMetadataFileList --source-file /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest/Info.plist --archive-ssu-assets
+2026-11-28 17:10:36.401 appintentsnltrainingprocessor[97812:20810360] Parsing options for appintentsnltrainingprocessor
+2026-11-28 17:10:36.401 appintentsnltrainingprocessor[97812:20810360] Starting AppIntents SSU YAML Generation
+2026-11-28 17:10:36.403 appintentsnltrainingprocessor[97812:20810360] No AppShortcuts found - Skipping.
+
+CodeSign /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest
+
+RegisterExecutionPolicyException /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-RegisterExecutionPolicyException /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest
+
+Touch /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest (in target 'CatinderTests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    /usr/bin/touch -c /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/PlugIns/CatinderTests.xctest
+
+CodeSign /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder.debug.dylib (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/Catinder.debug.dylib
+
+CodeSign /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/__preview.dylib (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/__preview.dylib
+/tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app/__preview.dylib: replacing existing signature
+
+CodeSign /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app
+
+Validate /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app (in target 'Catinder' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-validationUtility /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/Catinder.app -shallow-bundle -infoplist-subpath Info.plist
+
+ProcessInfoPlistFile /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/CatinderUITests-Runner.app/PlugIns/CatinderUITests.xctest/Info.plist /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderUITests.build/empty-CatinderUITests.plist (in target 'CatinderUITests' from project 'Catinder')
+    cd /Users/olesiamykhailyshyn/Documents/KSE/SE250\ Apple\ Platform\ Development/apd-hw-4
+    builtin-infoPlistUtility /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderUITests.build/empty-CatinderUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/catinder-derived/Build/Intermediates.noindex/Catinder.build/Debug-iphonesimulator/CatinderUITests.build/ProductTypeInfoPlistAdditions.plist -o /tmp/catinder-derived/Build/Products/Debug-iphonesimulator/CatinderUITests-Runner.app/PlugIns/CatinderUITests.xctest/Info.plist
+
+Test Suite 'All tests' started at 2026-11-28 17:10:37.923.
+Test Suite 'CatinderTests.xctest' started at 2026-11-28 17:10:37.923.
+Test Suite 'StarterCatinderTests' started at 2026-11-28 17:10:37.923.
+Test Case '-[CatinderTests.StarterCatinderTests testFixtureCyclesOffline]' started.
+Test Case '-[CatinderTests.StarterCatinderTests testFixtureCyclesOffline]' passed (2.049 seconds).
+Test Suite 'StarterCatinderTests' passed at 2026-11-28 17:10:39.973.
+	 Executed 1 test, with 0 failures (0 unexpected) in 2.049 (2.050) seconds
+Test Suite 'CatinderTests.xctest' passed at 2026-11-28 17:10:39.973.
+	 Executed 1 test, with 0 failures (0 unexpected) in 2.049 (2.050) seconds
+Test Suite 'All tests' passed at 2026-11-28 17:10:39.974.
+	 Executed 1 test, with 0 failures (0 unexpected) in 2.049 (2.051) seconds
+◇ Test run started.
+↳ Testing Library Version: 1902
+↳ Target Platform: arm64-apple-ios13.0-simulator
+◇ Suite DiscoveryViewModelTests started.
+◇ Test "Start requests exactly one cat, even if the screen appears again" started.
+✔ Test "Start requests exactly one cat, even if the screen appears again" passed after 0.001 seconds.
+◇ Test "While a request is pending the state is loading and next, retry and favorite do nothing" started.
+✔ Test "While a request is pending the state is loading and next, retry and favorite do nothing" passed after 0.001 seconds.
+◇ Test "Next while loading does not start a second request" started.
+✔ Test "Next while loading does not start a second request" passed after 0.001 seconds.
+◇ Test "Next replaces the displayed cat" started.
+✔ Test "Next replaces the displayed cat" passed after 0.001 seconds.
+◇ Test "Failure shows error, retry requests again from the same service" started.
+✔ Test "Failure shows error, retry requests again from the same service" passed after 0.001 seconds.
+◇ Test "Retry is unavailable when nothing failed, next is unavailable after a failure" started.
+✔ Test "Retry is unavailable when nothing failed, next is unavailable after a failure" passed after 0.001 seconds.
+◇ Test "Favorite saves the displayed cat once" started.
+✔ Test "Favorite saves the displayed cat once" passed after 0.001 seconds.
+◇ Test "Filter is passed to the selected request, next and retry" started.
+✔ Test "Filter is passed to the selected request, next and retry" passed after 0.001 seconds.
+◇ Test "Selecting the active filter again requests the next cat for it" started.
+✔ Test "Selecting the active filter again requests the next cat for it" passed after 0.001 seconds.
+◇ Test "Switching away and back during one pending request keeps its result" started.
+✔ Test "Switching away and back during one pending request keeps its result" passed after 0.001 seconds.
+◇ Test "Favorite does nothing after a failure" started.
+✔ Test "Favorite does nothing after a failure" passed after 0.001 seconds.
+◇ Test "Selecting a filter while loading updates the selection at once and requests it after the pending request" started.
+✔ Test "Selecting a filter while loading updates the selection at once and requests it after the pending request" passed after 0.001 seconds.
+◇ Test "Several filter taps during one pending request lead to one request for the last filter" started.
+✔ Test "Several filter taps during one pending request lead to one request for the last filter" passed after 0.010 seconds.
+◇ Test "Stored filter drives the first request" started.
+✔ Test "Stored filter drives the first request" passed after 0.001 seconds.
+◇ Test "Switching filters keeps favorites" started.
+✔ Test "Switching filters keeps favorites" passed after 0.001 seconds.
+◇ Test "With the real fixture, next cycles milo, luna, leo, milo" started.
+✔ Test "With the real fixture, next cycles milo, luna, leo, milo" passed after 4.041 seconds.
+✔ Suite DiscoveryViewModelTests passed after 4.059 seconds.
+◇ Suite FavoritesModelTests started.
+◇ Test "Adding a saved cat again changes nothing" started.
+✔ Test "Adding a saved cat again changes nothing" passed after 0.001 seconds.
+◇ Test "Removing then saving again appends at the end" started.
+✔ Test "Removing then saving again appends at the end" passed after 0.001 seconds.
+◇ Test "Removing deletes only that cat" started.
+✔ Test "Removing deletes only that cat" passed after 0.001 seconds.
+◇ Test "Every add and remove is written to storage" started.
+✔ Test "Every add and remove is written to storage" passed after 0.001 seconds.
+✔ Suite FavoritesModelTests passed after 0.002 seconds.
+◇ Suite PersistenceTests started.
+◇ Test "Favorites written by one launch are read back by the next, in order, with cat data" started.
+✔ Test "Favorites written by one launch are read back by the next, in order, with cat data" passed after 0.006 seconds.
+◇ Test "Unreadable stored data loads as an empty list" started.
+✔ Test "Unreadable stored data loads as an empty list" passed after 0.001 seconds.
+◇ Test "Filter round-trips; missing or unknown values mean all" started.
+✔ Test "Filter round-trips; missing or unknown values mean all" passed after 0.001 seconds.
+✔ Suite PersistenceTests passed after 0.009 seconds.
+◇ Suite LaunchConfigurationTests started.
+◇ Test "Scenario variable selects the service mode; only fail-first fails first" started.
+◇ Test case passing 3 arguments environment → ["CATINDER_SCENARIO": "success"], scenario → .success, failFirst → false to "Scenario variable selects the service mode; only fail-first fails first" started.
+​◇ Test case passing 3 arguments environment → ["CATINDER_SCENARIO": "loading"], scenario → .loading, failFirst → false to "Scenario variable selects the service mode; only fail-first fails first" started.
+​◇ Test case passing 3 arguments environment → ["CATINDER_SCENARIO": "fail-first"], scenario → .failFirst, failFirst → true to "Scenario variable selects the service mode; only fail-first fails first" started.
+​◇ Test case passing 3 arguments environment → [:], scenario → .none, failFirst → false to "Scenario variable selects the service mode; only fail-first fails first" started.
+​◇ Test case passing 3 arguments environment → ["CATINDER_SCENARIO": "something-else"], scenario → .none, failFirst → false to "Scenario variable selects the service mode; only fail-first fails first" started.
+​✔ Test "Scenario variable selects the service mode; only fail-first fails first" with 5 test cases passed after 0.002 seconds.
+◇ Test "Only CATINDER_RESET=1 requests a reset" started.
+✔ Test "Only CATINDER_RESET=1 requests a reset" passed after 0.001 seconds.
+✔ Suite LaunchConfigurationTests passed after 0.002 seconds.
+◇ Suite AppContainerResetTests started.
+◇ Test "Reset launch starts with no favorites and the `all` filter" started.
+✔ Test "Reset launch starts with no favorites and the `all` filter" passed after 0.001 seconds.
+◇ Test "Relaunch without reset keeps favorites and filter" started.
+✔ Test "Relaunch without reset keeps favorites and filter" passed after 0.002 seconds.
+✔ Suite AppContainerResetTests passed after 0.004 seconds.
+✔ Test run with 27 tests in 5 suites passed after 4.079 seconds.
+2026-11-28 17:10:44.774919+0200 CatinderUITests-Runner[97926:20811158] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-11-28 17:10:45.161.
+Test Suite 'CatinderUITests.xctest' started at 2026-11-28 17:10:45.162.
+Test Suite 'CatinderFlowUITests' started at 2026-11-28 17:10:45.162.
+Test Case '-[CatinderUITests.CatinderFlowUITests testFailFirstShowsErrorAndRetryReturnsMilo]' started.
+    t =     0.00s Start Test at 2026-11-28 17:10:45.162
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+2026-11-28 17:10:45.224 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:10:45.224 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     0.27s         Setting up automation session
+objc[97926]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x109ee4310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x109f5c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     0.73s         Wait for org.kse.Catinder to idle
+    t =     1.93s Waiting 10.0s for "cat.error" StaticText to exist
+    t =     2.98s     Checking `Expect predicate `existsNoRetry == 1` for object "cat.error" StaticText`
+    t =     2.98s         Checking existence of `"cat.error" StaticText`
+    t =     3.07s Find the "cat.retry" Button
+    t =     3.08s Checking existence of `"cat.name" StaticText`
+    t =     3.09s Find the "cat.next" Button
+    t =     4.11s     Find the "cat.next" Button (retry 1)
+    t =     5.14s     Find the "cat.next" Button (retry 2)
+    t =     5.16s Find the "cat.favorite" Button
+    t =     6.18s     Find the "cat.favorite" Button (retry 1)
+    t =     7.21s     Find the "cat.favorite" Button (retry 2)
+    t =     7.24s Tap "cat.retry" Button
+    t =     7.24s     Wait for org.kse.Catinder to idle
+    t =     7.24s     Find the "cat.retry" Button
+    t =     7.26s     Check for interrupting elements affecting "cat.retry" Button
+    t =     7.28s     Synthesize event
+    t =     7.57s     Wait for org.kse.Catinder to idle
+    t =     8.60s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     8.60s     Checking existence of `"cat.name" StaticText`
+    t =     8.61s     Find the "cat.name" StaticText
+    t =     8.62s Checking existence of `"cat.error" StaticText`
+    t =     8.63s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testFailFirstShowsErrorAndRetryReturnsMilo]' passed (8.855 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testFavoritesAddIdempotentOrderRemoveAndNavigation]' started.
+    t =     0.00s Start Test at 2026-11-28 17:10:54.019
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:97951
+2026-11-28 17:10:55.094 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:10:55.094 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     1.75s         Wait for org.kse.Catinder to idle
+    t =     2.95s Tap "nav.favorites" Button
+    t =     2.95s     Wait for org.kse.Catinder to idle
+    t =     3.00s     Find the "nav.favorites" Button
+    t =     3.06s     Check for interrupting elements affecting "nav.favorites" Button
+    t =     3.08s     Synthesize event
+    t =     3.36s     Wait for org.kse.Catinder to idle
+    t =     4.84s Waiting 5.0s for "favorites.empty" StaticText to exist
+    t =     5.87s     Checking `Expect predicate `existsNoRetry == 1` for object "favorites.empty" StaticText`
+    t =     5.87s         Checking existence of `"favorites.empty" StaticText`
+    t =     5.90s Tap "nav.discovery" Button
+    t =     5.90s     Wait for org.kse.Catinder to idle
+    t =     5.91s     Find the "nav.discovery" Button
+    t =     5.92s     Check for interrupting elements affecting "nav.discovery" Button
+    t =     5.93s     Synthesize event
+    t =     6.21s     Wait for org.kse.Catinder to idle
+    t =     8.70s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     8.70s     Checking existence of `"cat.name" StaticText`
+    t =     8.73s     Find the "cat.name" StaticText
+    t =     8.75s Tap "cat.favorite" Button
+    t =     8.75s     Wait for org.kse.Catinder to idle
+    t =     8.75s     Find the "cat.favorite" Button
+    t =     8.76s     Check for interrupting elements affecting "cat.favorite" Button
+    t =     8.78s     Synthesize event
+    t =     9.06s     Wait for org.kse.Catinder to idle
+    t =     9.07s Tap "cat.favorite" Button
+    t =     9.07s     Wait for org.kse.Catinder to idle
+    t =     9.07s     Find the "cat.favorite" Button
+    t =     9.09s     Check for interrupting elements affecting "cat.favorite" Button
+    t =     9.10s     Synthesize event
+    t =     9.38s     Wait for org.kse.Catinder to idle
+    t =     9.39s Tap "cat.next" Button
+    t =     9.39s     Wait for org.kse.Catinder to idle
+    t =     9.39s     Find the "cat.next" Button
+    t =     9.42s     Check for interrupting elements affecting "cat.next" Button
+    t =     9.44s     Synthesize event
+    t =     9.73s     Wait for org.kse.Catinder to idle
+    t =    10.75s Checking `Expect predicate `exists == 1 AND value == "luna"` for object "cat.name" StaticText`
+    t =    10.75s     Checking existence of `"cat.name" StaticText`
+    t =    10.78s     Find the "cat.name" StaticText
+    t =    10.80s Tap "cat.favorite" Button
+    t =    10.80s     Wait for org.kse.Catinder to idle
+    t =    10.80s     Find the "cat.favorite" Button
+    t =    10.81s     Check for interrupting elements affecting "cat.favorite" Button
+    t =    10.83s     Synthesize event
+    t =    11.12s     Wait for org.kse.Catinder to idle
+    t =    11.12s Tap "nav.favorites" Button
+    t =    11.12s     Wait for org.kse.Catinder to idle
+    t =    11.13s     Find the "nav.favorites" Button
+    t =    11.15s     Check for interrupting elements affecting "nav.favorites" Button
+    t =    11.17s     Synthesize event
+    t =    11.46s     Wait for org.kse.Catinder to idle
+    t =    12.97s Waiting 5.0s for "favorite.milo" StaticText to exist
+    t =    14.00s     Checking `Expect predicate `existsNoRetry == 1` for object "favorite.milo" StaticText`
+    t =    14.01s         Checking existence of `"favorite.milo" StaticText`
+    t =    14.05s Get all elements bound by index for: Elements matching predicate 'identifier BEGINSWITH "favorite."'
+    t =    14.06s Find the StaticText (Element at index 1)
+    t =    14.07s Find the StaticText (Element at index 0)
+    t =    14.09s Find the "favorite.milo" StaticText
+    t =    14.10s Find the "favorite.luna" StaticText
+    t =    14.11s Checking existence of `"favorites.empty" StaticText`
+    t =    14.12s Tap "favorite.remove.milo" Button
+    t =    14.12s     Wait for org.kse.Catinder to idle
+    t =    14.12s     Find the "favorite.remove.milo" Button
+    t =    14.13s     Check for interrupting elements affecting "favorite.remove.milo" Button
+    t =    14.15s     Synthesize event
+    t =    14.43s     Wait for org.kse.Catinder to idle
+    t =    15.46s Checking `Expect predicate `exists == 0` for object "favorite.milo" StaticText`
+    t =    15.46s     Checking existence of `"favorite.milo" StaticText`
+    t =    15.49s Get all elements bound by index for: Elements matching predicate 'identifier BEGINSWITH "favorite."'
+    t =    15.51s Find the StaticText (Element at index 0)
+    t =    15.52s Tap "nav.discovery" Button
+    t =    15.52s     Wait for org.kse.Catinder to idle
+    t =    15.52s     Find the "nav.discovery" Button
+    t =    15.54s     Check for interrupting elements affecting "nav.discovery" Button
+    t =    15.55s     Synthesize event
+    t =    15.83s     Wait for org.kse.Catinder to idle
+    t =    17.34s Checking existence of `"cat.name" StaticText`
+    t =    17.36s Find the "cat.name" StaticText
+    t =    17.38s Checking existence of `"cat.loading" ActivityIndicator`
+    t =    17.39s Tap "cat.next" Button
+    t =    17.39s     Wait for org.kse.Catinder to idle
+    t =    17.39s     Find the "cat.next" Button
+    t =    17.41s     Check for interrupting elements affecting "cat.next" Button
+    t =    17.42s     Synthesize event
+    t =    17.70s     Wait for org.kse.Catinder to idle
+    t =    18.73s Checking `Expect predicate `exists == 1 AND value == "leo"` for object "cat.name" StaticText`
+    t =    18.73s     Checking existence of `"cat.name" StaticText`
+    t =    18.76s     Find the "cat.name" StaticText
+    t =    18.78s Tap "cat.next" Button
+    t =    18.78s     Wait for org.kse.Catinder to idle
+    t =    18.78s     Find the "cat.next" Button
+    t =    18.80s     Check for interrupting elements affecting "cat.next" Button
+    t =    18.81s     Synthesize event
+    t =    19.10s     Wait for org.kse.Catinder to idle
+    t =    20.12s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =    20.12s     Checking existence of `"cat.name" StaticText`
+    t =    20.14s     Find the "cat.name" StaticText
+    t =    20.15s Tap "cat.favorite" Button
+    t =    20.15s     Wait for org.kse.Catinder to idle
+    t =    20.15s     Find the "cat.favorite" Button
+    t =    20.16s     Check for interrupting elements affecting "cat.favorite" Button
+    t =    20.17s     Synthesize event
+    t =    20.46s     Wait for org.kse.Catinder to idle
+    t =    20.47s Tap "nav.favorites" Button
+    t =    20.47s     Wait for org.kse.Catinder to idle
+    t =    20.47s     Find the "nav.favorites" Button
+    t =    20.50s     Check for interrupting elements affecting "nav.favorites" Button
+    t =    20.52s     Synthesize event
+    t =    20.80s     Wait for org.kse.Catinder to idle
+    t =    22.27s Waiting 5.0s for "favorite.milo" StaticText to exist
+    t =    23.31s     Checking `Expect predicate `existsNoRetry == 1` for object "favorite.milo" StaticText`
+    t =    23.31s         Checking existence of `"favorite.milo" StaticText`
+    t =    23.34s Get all elements bound by index for: Elements matching predicate 'identifier BEGINSWITH "favorite."'
+    t =    23.36s Find the StaticText (Element at index 1)
+    t =    23.38s Find the StaticText (Element at index 0)
+    t =    23.39s Find the "favorite.luna" StaticText
+    t =    23.40s Find the "favorite.milo" StaticText
+    t =    23.41s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testFavoritesAddIdempotentOrderRemoveAndNavigation]' passed (23.640 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testFavoritesSurviveRelaunchAndRemovalsStick]' started.
+    t =     0.00s Start Test at 2026-11-28 17:11:17.661
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:98077
+2026-11-28 17:11:18.729 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:11:18.729 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     1.75s         Wait for org.kse.Catinder to idle
+    t =     3.97s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     3.97s     Checking existence of `"cat.name" StaticText`
+    t =     4.07s     Find the "cat.name" StaticText
+    t =     4.09s Tap "cat.favorite" Button
+    t =     4.09s     Wait for org.kse.Catinder to idle
+    t =     4.09s     Find the "cat.favorite" Button
+    t =     4.10s     Check for interrupting elements affecting "cat.favorite" Button
+    t =     4.11s     Synthesize event
+    t =     4.39s     Wait for org.kse.Catinder to idle
+    t =     4.39s Tap "cat.next" Button
+    t =     4.39s     Wait for org.kse.Catinder to idle
+    t =     4.40s     Find the "cat.next" Button
+    t =     4.42s     Check for interrupting elements affecting "cat.next" Button
+    t =     4.43s     Synthesize event
+    t =     4.72s     Wait for org.kse.Catinder to idle
+    t =     5.74s Checking `Expect predicate `exists == 1 AND value == "luna"` for object "cat.name" StaticText`
+    t =     5.74s     Checking existence of `"cat.name" StaticText`
+    t =     5.77s     Find the "cat.name" StaticText
+    t =     5.79s Tap "cat.favorite" Button
+    t =     5.79s     Wait for org.kse.Catinder to idle
+    t =     5.79s     Find the "cat.favorite" Button
+    t =     5.81s     Check for interrupting elements affecting "cat.favorite" Button
+    t =     5.82s     Synthesize event
+    t =     6.11s     Wait for org.kse.Catinder to idle
+    t =     6.11s Terminate org.kse.Catinder:98366
+    t =     7.16s Open org.kse.Catinder
+    t =     7.16s     Launch org.kse.Catinder
+2026-11-28 17:11:24.822 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:11:24.822 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     7.37s         Setting up automation session
+    t =     7.82s         Wait for org.kse.Catinder to idle
+    t =     9.00s Tap "nav.favorites" Button
+    t =     9.00s     Wait for org.kse.Catinder to idle
+    t =     9.04s     Find the "nav.favorites" Button
+    t =     9.09s     Check for interrupting elements affecting "nav.favorites" Button
+    t =     9.10s     Synthesize event
+    t =     9.39s     Wait for org.kse.Catinder to idle
+    t =    10.86s Waiting 5.0s for "favorite.milo" StaticText to exist
+    t =    11.89s     Checking `Expect predicate `existsNoRetry == 1` for object "favorite.milo" StaticText`
+    t =    11.89s         Checking existence of `"favorite.milo" StaticText`
+    t =    11.94s Get all elements bound by index for: Elements matching predicate 'identifier BEGINSWITH "favorite."'
+    t =    11.95s Find the StaticText (Element at index 1)
+    t =    11.97s Find the StaticText (Element at index 0)
+    t =    11.98s Find the "favorite.milo" StaticText
+    t =    11.99s Find the "favorite.luna" StaticText
+    t =    12.00s Tap "favorite.remove.milo" Button
+    t =    12.00s     Wait for org.kse.Catinder to idle
+    t =    12.01s     Find the "favorite.remove.milo" Button
+    t =    12.02s     Check for interrupting elements affecting "favorite.remove.milo" Button
+    t =    12.03s     Synthesize event
+    t =    12.32s     Wait for org.kse.Catinder to idle
+    t =    12.32s Terminate org.kse.Catinder:98443
+    t =    13.36s Open org.kse.Catinder
+    t =    13.36s     Launch org.kse.Catinder
+2026-11-28 17:11:31.022 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:11:31.022 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    13.57s         Setting up automation session
+    t =    14.05s         Wait for org.kse.Catinder to idle
+    t =    16.24s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =    16.24s     Checking existence of `"cat.name" StaticText`
+    t =    16.31s     Find the "cat.name" StaticText
+    t =    16.32s Tap "nav.favorites" Button
+    t =    16.33s     Wait for org.kse.Catinder to idle
+    t =    16.33s     Find the "nav.favorites" Button
+    t =    16.34s     Check for interrupting elements affecting "nav.favorites" Button
+    t =    16.35s     Synthesize event
+    t =    16.64s     Wait for org.kse.Catinder to idle
+    t =    18.11s Waiting 5.0s for "favorite.luna" StaticText to exist
+    t =    19.14s     Checking `Expect predicate `existsNoRetry == 1` for object "favorite.luna" StaticText`
+    t =    19.14s         Checking existence of `"favorite.luna" StaticText`
+    t =    19.18s Checking existence of `"favorite.milo" StaticText`
+    t =    19.19s Get all elements bound by index for: Elements matching predicate 'identifier BEGINSWITH "favorite."'
+    t =    19.20s Find the StaticText (Element at index 0)
+    t =    19.21s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testFavoritesSurviveRelaunchAndRemovalsStick]' passed (19.482 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testFilterControlsSetSelectionValue]' started.
+    t =     0.00s Start Test at 2026-11-28 17:11:37.144
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:98517
+2026-11-28 17:11:38.221 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:11:38.221 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     1.73s         Wait for org.kse.Catinder to idle
+    t =     3.94s Checking `Expect predicate `exists == 1 AND value == "all"` for object "breed.selection" StaticText`
+    t =     3.94s     Checking existence of `"breed.selection" StaticText`
+    t =     4.01s     Find the "breed.selection" StaticText
+    t =     5.04s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     5.04s     Checking existence of `"cat.name" StaticText`
+    t =     5.07s     Find the "cat.name" StaticText
+    t =     5.09s Tap "breed.tabby" Button
+    t =     5.09s     Wait for org.kse.Catinder to idle
+    t =     5.09s     Find the "breed.tabby" Button
+    t =     5.11s     Check for interrupting elements affecting "breed.tabby" Button
+    t =     5.12s     Synthesize event
+    t =     5.41s     Wait for org.kse.Catinder to idle
+    t =     6.43s Checking `Expect predicate `exists == 1 AND value == "tabby"` for object "breed.selection" StaticText`
+    t =     6.43s     Checking existence of `"breed.selection" StaticText`
+    t =     6.46s     Find the "breed.selection" StaticText
+    t =     7.50s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     7.50s     Checking existence of `"cat.name" StaticText`
+    t =     7.51s     Find the "cat.name" StaticText
+    t =     7.52s Tap "breed.siamese" Button
+    t =     7.52s     Wait for org.kse.Catinder to idle
+    t =     7.52s     Find the "breed.siamese" Button
+    t =     7.53s     Check for interrupting elements affecting "breed.siamese" Button
+    t =     7.55s     Synthesize event
+    t =     7.83s     Wait for org.kse.Catinder to idle
+    t =     8.86s Checking `Expect predicate `exists == 1 AND value == "siamese"` for object "breed.selection" StaticText`
+    t =     8.86s     Checking existence of `"breed.selection" StaticText`
+    t =     8.89s     Find the "breed.selection" StaticText
+    t =     9.93s Checking `Expect predicate `exists == 1 AND value == "luna"` for object "cat.name" StaticText`
+    t =     9.93s     Checking existence of `"cat.name" StaticText`
+    t =     9.96s     Find the "cat.name" StaticText
+    t =     9.98s Tap "breed.all" Button
+    t =     9.98s     Wait for org.kse.Catinder to idle
+    t =     9.98s     Find the "breed.all" Button
+    t =     9.99s     Check for interrupting elements affecting "breed.all" Button
+    t =    10.00s     Synthesize event
+    t =    10.29s     Wait for org.kse.Catinder to idle
+    t =    11.32s Checking `Expect predicate `exists == 1 AND value == "all"` for object "breed.selection" StaticText`
+    t =    11.32s     Checking existence of `"breed.selection" StaticText`
+    t =    11.35s     Find the "breed.selection" StaticText
+    t =    12.40s Checking `Expect predicate `exists == 1 AND value == "luna"` for object "cat.name" StaticText`
+    t =    12.40s     Checking existence of `"cat.name" StaticText`
+    t =    12.43s     Find the "cat.name" StaticText
+    t =    12.45s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testFilterControlsSetSelectionValue]' passed (12.689 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testFilteredNextSequences]' started.
+    t =     0.00s Start Test at 2026-11-28 17:11:49.834
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:98623
+2026-11-28 17:11:50.902 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:11:50.902 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     1.76s         Wait for org.kse.Catinder to idle
+    t =     3.99s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     3.99s     Checking existence of `"cat.name" StaticText`
+    t =     4.07s     Find the "cat.name" StaticText
+    t =     4.09s Tap "breed.tabby" Button
+    t =     4.09s     Wait for org.kse.Catinder to idle
+    t =     4.09s     Find the "breed.tabby" Button
+    t =     4.10s     Check for interrupting elements affecting "breed.tabby" Button
+    t =     4.11s     Synthesize event
+    t =     4.40s     Wait for org.kse.Catinder to idle
+    t =     5.43s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     5.43s     Checking existence of `"cat.name" StaticText`
+    t =     5.46s     Find the "cat.name" StaticText
+    t =     5.48s Tap "cat.next" Button
+    t =     5.48s     Wait for org.kse.Catinder to idle
+    t =     5.48s     Find the "cat.next" Button
+    t =     5.49s     Check for interrupting elements affecting "cat.next" Button
+    t =     5.51s     Synthesize event
+    t =     5.80s     Wait for org.kse.Catinder to idle
+    t =     6.81s Checking `Expect predicate `exists == 1 AND value == "leo"` for object "cat.name" StaticText`
+    t =     6.81s     Checking existence of `"cat.name" StaticText`
+    t =     6.84s     Find the "cat.name" StaticText
+    t =     6.86s Tap "cat.next" Button
+    t =     6.86s     Wait for org.kse.Catinder to idle
+    t =     6.86s     Find the "cat.next" Button
+    t =     6.87s     Check for interrupting elements affecting "cat.next" Button
+    t =     6.89s     Synthesize event
+    t =     7.17s     Wait for org.kse.Catinder to idle
+    t =     8.19s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     8.19s     Checking existence of `"cat.name" StaticText`
+    t =     8.22s     Find the "cat.name" StaticText
+    t =     8.24s Tap "breed.siamese" Button
+    t =     8.24s     Wait for org.kse.Catinder to idle
+    t =     8.24s     Find the "breed.siamese" Button
+    t =     8.26s     Check for interrupting elements affecting "breed.siamese" Button
+    t =     8.27s     Synthesize event
+    t =     8.56s     Wait for org.kse.Catinder to idle
+    t =     9.59s Checking `Expect predicate `exists == 1 AND value == "luna"` for object "cat.name" StaticText`
+    t =     9.59s     Checking existence of `"cat.name" StaticText`
+    t =     9.62s     Find the "cat.name" StaticText
+    t =     9.64s Tap "cat.next" Button
+    t =     9.64s     Wait for org.kse.Catinder to idle
+    t =     9.64s     Find the "cat.next" Button
+    t =     9.66s     Check for interrupting elements affecting "cat.next" Button
+    t =     9.67s     Synthesize event
+    t =     9.96s     Wait for org.kse.Catinder to idle
+    t =    10.97s Checking `Expect predicate `exists == 1 AND value == "luna"` for object "cat.name" StaticText`
+    t =    10.97s     Checking existence of `"cat.name" StaticText`
+    t =    11.00s     Find the "cat.name" StaticText
+    t =    11.02s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testFilteredNextSequences]' passed (11.265 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testFilterKeepsFavoritesAndFilteredCatCanBeSavedAndRemoved]' started.
+    t =     0.00s Start Test at 2026-11-28 17:12:01.100
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:98775
+2026-11-28 17:12:02.169 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:12:02.169 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     1.75s         Wait for org.kse.Catinder to idle
+    t =     3.96s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     3.96s     Checking existence of `"cat.name" StaticText`
+    t =     4.02s     Find the "cat.name" StaticText
+    t =     4.03s Tap "cat.favorite" Button
+    t =     4.03s     Wait for org.kse.Catinder to idle
+    t =     4.03s     Find the "cat.favorite" Button
+    t =     4.04s     Check for interrupting elements affecting "cat.favorite" Button
+    t =     4.06s     Synthesize event
+    t =     4.34s     Wait for org.kse.Catinder to idle
+    t =     4.35s Tap "breed.siamese" Button
+    t =     4.35s     Wait for org.kse.Catinder to idle
+    t =     4.35s     Find the "breed.siamese" Button
+    t =     4.37s     Check for interrupting elements affecting "breed.siamese" Button
+    t =     4.39s     Synthesize event
+    t =     4.68s     Wait for org.kse.Catinder to idle
+    t =     5.72s Checking `Expect predicate `exists == 1 AND value == "luna"` for object "cat.name" StaticText`
+    t =     5.72s     Checking existence of `"cat.name" StaticText`
+    t =     5.75s     Find the "cat.name" StaticText
+    t =     5.77s Tap "cat.favorite" Button
+    t =     5.77s     Wait for org.kse.Catinder to idle
+    t =     5.77s     Find the "cat.favorite" Button
+    t =     5.78s     Check for interrupting elements affecting "cat.favorite" Button
+    t =     5.80s     Synthesize event
+    t =     6.09s     Wait for org.kse.Catinder to idle
+    t =     6.09s Tap "breed.tabby" Button
+    t =     6.09s     Wait for org.kse.Catinder to idle
+    t =     6.09s     Find the "breed.tabby" Button
+    t =     6.12s     Check for interrupting elements affecting "breed.tabby" Button
+    t =     6.14s     Synthesize event
+    t =     6.43s     Wait for org.kse.Catinder to idle
+    t =     7.46s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     7.47s     Checking existence of `"cat.name" StaticText`
+    t =     7.50s     Find the "cat.name" StaticText
+    t =     7.52s Tap "nav.favorites" Button
+    t =     7.52s     Wait for org.kse.Catinder to idle
+    t =     7.52s     Find the "nav.favorites" Button
+    t =     7.53s     Check for interrupting elements affecting "nav.favorites" Button
+    t =     7.55s     Synthesize event
+    t =     7.83s     Wait for org.kse.Catinder to idle
+    t =     9.34s Waiting 5.0s for "favorite.luna" StaticText to exist
+    t =    10.35s     Checking `Expect predicate `existsNoRetry == 1` for object "favorite.luna" StaticText`
+    t =    10.35s         Checking existence of `"favorite.luna" StaticText`
+    t =    10.39s Get all elements bound by index for: Elements matching predicate 'identifier BEGINSWITH "favorite."'
+    t =    10.41s Find the StaticText (Element at index 1)
+    t =    10.42s Find the StaticText (Element at index 0)
+    t =    10.44s Find the "favorite.milo" StaticText
+    t =    10.45s Find the "favorite.luna" StaticText
+    t =    10.46s Tap "favorite.remove.luna" Button
+    t =    10.46s     Wait for org.kse.Catinder to idle
+    t =    10.46s     Find the "favorite.remove.luna" Button
+    t =    10.47s     Check for interrupting elements affecting "favorite.remove.luna" Button
+    t =    10.48s     Synthesize event
+    t =    10.77s     Wait for org.kse.Catinder to idle
+    t =    11.79s Checking `Expect predicate `exists == 0` for object "favorite.luna" StaticText`
+    t =    11.79s     Checking existence of `"favorite.luna" StaticText`
+    t =    11.82s Get all elements bound by index for: Elements matching predicate 'identifier BEGINSWITH "favorite."'
+    t =    11.84s Find the StaticText (Element at index 0)
+    t =    11.85s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testFilterKeepsFavoritesAndFilteredCatCanBeSavedAndRemoved]' passed (12.065 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testFilterSurvivesRelaunchAndResetRestoresAll]' started.
+    t =     0.00s Start Test at 2026-11-28 17:12:13.166
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:98904
+2026-11-28 17:12:14.237 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:12:14.237 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     1.75s         Wait for org.kse.Catinder to idle
+    t =     3.97s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     3.97s     Checking existence of `"cat.name" StaticText`
+    t =     4.06s     Find the "cat.name" StaticText
+    t =     4.08s Tap "breed.siamese" Button
+    t =     4.08s     Wait for org.kse.Catinder to idle
+    t =     4.08s     Find the "breed.siamese" Button
+    t =     4.09s     Check for interrupting elements affecting "breed.siamese" Button
+    t =     4.10s     Synthesize event
+    t =     4.39s     Wait for org.kse.Catinder to idle
+    t =     5.40s Checking `Expect predicate `exists == 1 AND value == "luna"` for object "cat.name" StaticText`
+    t =     5.40s     Checking existence of `"cat.name" StaticText`
+    t =     5.43s     Find the "cat.name" StaticText
+    t =     5.45s Terminate org.kse.Catinder:99067
+    t =     6.47s Open org.kse.Catinder
+    t =     6.47s     Launch org.kse.Catinder
+2026-11-28 17:12:19.639 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:12:19.639 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     6.68s         Setting up automation session
+    t =     7.14s         Wait for org.kse.Catinder to idle
+    t =     9.33s Checking `Expect predicate `exists == 1 AND value == "siamese"` for object "breed.selection" StaticText`
+    t =     9.34s     Checking existence of `"breed.selection" StaticText`
+    t =     9.40s     Find the "breed.selection" StaticText
+    t =    10.44s Checking `Expect predicate `exists == 1 AND value == "luna"` for object "cat.name" StaticText`
+    t =    10.44s     Checking existence of `"cat.name" StaticText`
+    t =    10.47s     Find the "cat.name" StaticText
+    t =    10.49s Terminate org.kse.Catinder:99143
+    t =    11.52s Open org.kse.Catinder
+    t =    11.52s     Launch org.kse.Catinder
+2026-11-28 17:12:24.687 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:12:24.687 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    11.73s         Setting up automation session
+    t =    12.20s         Wait for org.kse.Catinder to idle
+    t =    14.40s Checking `Expect predicate `exists == 1 AND value == "all"` for object "breed.selection" StaticText`
+    t =    14.40s     Checking existence of `"breed.selection" StaticText`
+    t =    14.47s     Find the "breed.selection" StaticText
+    t =    15.50s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =    15.50s     Checking existence of `"cat.name" StaticText`
+    t =    15.53s     Find the "cat.name" StaticText
+    t =    15.55s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testFilterSurvivesRelaunchAndResetRestoresAll]' passed (15.788 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testFilterTapDuringLoadingUpdatesSelection]' started.
+    t =     0.00s Start Test at 2026-11-28 17:12:28.955
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:99218
+2026-11-28 17:12:30.023 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:12:30.023 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     1.75s         Wait for org.kse.Catinder to idle
+    t =     2.94s Waiting 5.0s for "cat.loading" ActivityIndicator to exist
+    t =     3.96s     Checking `Expect predicate `existsNoRetry == 1` for object "cat.loading" ActivityIndicator`
+    t =     3.96s         Checking existence of `"cat.loading" ActivityIndicator`
+    t =     4.04s Find the "breed.tabby" Button
+    t =     4.05s Tap "breed.tabby" Button
+    t =     4.05s     Wait for org.kse.Catinder to idle
+    t =     4.05s     Find the "breed.tabby" Button
+    t =     4.06s     Check for interrupting elements affecting "breed.tabby" Button
+    t =     4.08s     Synthesize event
+    t =     4.36s     Wait for org.kse.Catinder to idle
+    t =     5.40s Checking `Expect predicate `exists == 1 AND value == "tabby"` for object "breed.selection" StaticText`
+    t =     5.40s     Checking existence of `"breed.selection" StaticText`
+    t =     5.43s     Find the "breed.selection" StaticText
+    t =     5.44s Tap "breed.siamese" Button
+    t =     5.44s     Wait for org.kse.Catinder to idle
+    t =     5.45s     Find the "breed.siamese" Button
+    t =     5.46s     Check for interrupting elements affecting "breed.siamese" Button
+    t =     5.47s     Synthesize event
+    t =     5.76s     Wait for org.kse.Catinder to idle
+    t =     6.78s Checking `Expect predicate `exists == 1 AND value == "siamese"` for object "breed.selection" StaticText`
+    t =     6.78s     Checking existence of `"breed.selection" StaticText`
+    t =     6.81s     Find the "breed.selection" StaticText
+    t =     6.82s Checking existence of `"cat.loading" ActivityIndicator`
+    t =     6.84s Checking existence of `"cat.name" StaticText`
+    t =     6.85s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testFilterTapDuringLoadingUpdatesSelection]' passed (7.059 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testFirstCatIsMiloWithImageAndDiscoverySelected]' started.
+    t =     0.00s Start Test at 2026-11-28 17:12:36.015
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:99270
+2026-11-28 17:12:37.084 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:12:37.084 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     1.73s         Wait for org.kse.Catinder to idle
+    t =     2.91s Find the "nav.discovery" Button
+    t =     4.03s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     4.03s     Checking existence of `"cat.name" StaticText`
+    t =     4.06s     Find the "cat.name" StaticText
+    t =     4.08s Checking existence of `"cat.image" Image`
+    t =     4.09s Checking existence of `"cat.loading" ActivityIndicator`
+    t =     4.11s Find the "cat.next" Button
+    t =     4.12s Find the "cat.favorite" Button
+    t =     4.14s Find the "nav.discovery" Button
+    t =     4.15s Find the "nav.favorites" Button
+    t =     4.17s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testFirstCatIsMiloWithImageAndDiscoverySelected]' passed (4.392 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testLaunchWithoutScenarioWorksOffline]' started.
+    t =     0.00s Start Test at 2026-11-28 17:12:40.409
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:99375
+2026-11-28 17:12:41.482 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:12:41.482 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     1.74s         Wait for org.kse.Catinder to idle
+    t =     3.93s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     3.93s     Checking existence of `"cat.name" StaticText`
+    t =     4.00s     Find the "cat.name" StaticText
+    t =     4.02s Checking existence of `"cat.image" Image`
+    t =     4.03s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testLaunchWithoutScenarioWorksOffline]' passed (4.282 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testLoadingHidesCatBlocksActionsAndKeepsNavigation]' started.
+    t =     0.00s Start Test at 2026-11-28 17:12:44.692
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:99428
+2026-11-28 17:12:45.757 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:12:45.757 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     1.71s         Wait for org.kse.Catinder to idle
+    t =     2.89s Waiting 5.0s for "cat.loading" ActivityIndicator to exist
+    t =     3.91s     Checking `Expect predicate `existsNoRetry == 1` for object "cat.loading" ActivityIndicator`
+    t =     3.91s         Checking existence of `"cat.loading" ActivityIndicator`
+    t =     3.98s Checking existence of `"cat.name" StaticText`
+    t =     3.99s Checking existence of `"cat.image" Image`
+    t =     4.00s Find the "cat.next" Button
+    t =     5.02s     Find the "cat.next" Button (retry 1)
+    t =     6.05s     Find the "cat.next" Button (retry 2)
+    t =     6.08s Find the "cat.favorite" Button
+    t =     7.10s     Find the "cat.favorite" Button (retry 1)
+    t =     8.13s     Find the "cat.favorite" Button (retry 2)
+    t =     8.14s Find the "nav.favorites" Button
+    t =     8.15s Tap "nav.favorites" Button
+    t =     8.15s     Wait for org.kse.Catinder to idle
+    t =     8.16s     Find the "nav.favorites" Button
+    t =     8.17s     Check for interrupting elements affecting "nav.favorites" Button
+    t =     8.18s     Synthesize event
+    t =     8.47s     Wait for org.kse.Catinder to idle
+    t =     9.92s Waiting 5.0s for "favorites.empty" StaticText to exist
+    t =    10.94s     Checking `Expect predicate `existsNoRetry == 1` for object "favorites.empty" StaticText`
+    t =    10.94s         Checking existence of `"favorites.empty" StaticText`
+    t =    10.97s Tap "nav.discovery" Button
+    t =    10.97s     Wait for org.kse.Catinder to idle
+    t =    10.98s     Find the "nav.discovery" Button
+    t =    10.99s     Check for interrupting elements affecting "nav.discovery" Button
+    t =    11.00s     Synthesize event
+    t =    11.29s     Wait for org.kse.Catinder to idle
+    t =    12.80s Waiting 5.0s for "cat.loading" ActivityIndicator to exist
+    t =    13.83s     Checking `Expect predicate `existsNoRetry == 1` for object "cat.loading" ActivityIndicator`
+    t =    13.83s         Checking existence of `"cat.loading" ActivityIndicator`
+    t =    13.86s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testLoadingHidesCatBlocksActionsAndKeepsNavigation]' passed (14.129 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testNextCyclesLunaLeoMilo]' started.
+    t =     0.00s Start Test at 2026-11-28 17:12:58.821
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.03s     Launch org.kse.Catinder
+    t =     0.03s         Terminate org.kse.Catinder:99482
+2026-11-28 17:12:59.893 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:12:59.893 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     1.77s         Wait for org.kse.Catinder to idle
+    t =     3.99s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     3.99s     Checking existence of `"cat.name" StaticText`
+    t =     4.07s     Find the "cat.name" StaticText
+    t =     4.08s Tap "cat.next" Button
+    t =     4.08s     Wait for org.kse.Catinder to idle
+    t =     4.08s     Find the "cat.next" Button
+    t =     4.10s     Check for interrupting elements affecting "cat.next" Button
+    t =     4.11s     Synthesize event
+    t =     4.39s     Wait for org.kse.Catinder to idle
+    t =     5.42s Checking `Expect predicate `exists == 1 AND value == "luna"` for object "cat.name" StaticText`
+    t =     5.42s     Checking existence of `"cat.name" StaticText`
+    t =     5.45s     Find the "cat.name" StaticText
+    t =     5.47s Tap "cat.next" Button
+    t =     5.47s     Wait for org.kse.Catinder to idle
+    t =     5.47s     Find the "cat.next" Button
+    t =     5.49s     Check for interrupting elements affecting "cat.next" Button
+    t =     5.50s     Synthesize event
+    t =     5.79s     Wait for org.kse.Catinder to idle
+    t =     6.80s Checking `Expect predicate `exists == 1 AND value == "leo"` for object "cat.name" StaticText`
+    t =     6.81s     Checking existence of `"cat.name" StaticText`
+    t =     6.84s     Find the "cat.name" StaticText
+    t =     6.85s Tap "cat.next" Button
+    t =     6.85s     Wait for org.kse.Catinder to idle
+    t =     6.86s     Find the "cat.next" Button
+    t =     6.87s     Check for interrupting elements affecting "cat.next" Button
+    t =     6.88s     Synthesize event
+    t =     7.16s     Wait for org.kse.Catinder to idle
+    t =     8.18s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     8.18s     Checking existence of `"cat.name" StaticText`
+    t =     8.21s     Find the "cat.name" StaticText
+    t =     8.23s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testNextCyclesLunaLeoMilo]' passed (8.471 seconds).
+Test Case '-[CatinderUITests.CatinderFlowUITests testNextHidesPreviousCatImmediately]' started.
+    t =     0.00s Start Test at 2026-11-28 17:13:07.293
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:99658
+2026-11-28 17:13:08.362 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:13:08.362 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.28s         Setting up automation session
+    t =     1.77s         Wait for org.kse.Catinder to idle
+    t =     3.97s Checking `Expect predicate `exists == 1 AND value == "milo"` for object "cat.name" StaticText`
+    t =     3.98s     Checking existence of `"cat.name" StaticText`
+    t =     4.06s     Find the "cat.name" StaticText
+    t =     4.07s Tap "cat.next" Button
+    t =     4.07s     Wait for org.kse.Catinder to idle
+    t =     4.07s     Find the "cat.next" Button
+    t =     4.08s     Check for interrupting elements affecting "cat.next" Button
+    t =     4.10s     Synthesize event
+    t =     4.38s     Wait for org.kse.Catinder to idle
+    t =     4.39s Checking existence of `"cat.loading" ActivityIndicator`
+    t =     4.41s Checking existence of `"cat.name" StaticText`
+    t =     4.43s Checking existence of `"cat.image" Image`
+    t =     5.44s Checking `Expect predicate `exists == 1 AND value == "luna"` for object "cat.name" StaticText`
+    t =     5.45s     Checking existence of `"cat.name" StaticText`
+    t =     5.47s     Find the "cat.name" StaticText
+    t =     5.49s Tear Down
+Test Case '-[CatinderUITests.CatinderFlowUITests testNextHidesPreviousCatImmediately]' passed (5.735 seconds).
+Test Suite 'CatinderFlowUITests' passed at 2026-11-28 17:13:13.029.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 147.854 (147.867) seconds
+Test Suite 'CatinderUITests' started at 2026-11-28 17:13:13.029.
+Test Case '-[CatinderUITests.CatinderUITests testStarterApplicationLaunches]' started.
+    t =     0.00s Start Test at 2026-11-28 17:13:13.030
+    t =     0.02s Set Up
+    t =     0.02s Open org.kse.Catinder
+    t =     0.02s     Launch org.kse.Catinder
+    t =     0.02s         Terminate org.kse.Catinder:99774
+2026-11-28 17:13:14.091 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-11-28 17:13:14.091 xcodebuild[97756:20810067] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.27s         Setting up automation session
+    t =     1.72s         Wait for org.kse.Catinder to idle
+    t =     2.90s Wait for org.kse.Catinder to become Running Foreground
+    t =     2.90s Tear Down
+Test Case '-[CatinderUITests.CatinderUITests testStarterApplicationLaunches]' passed (3.141 seconds).
+Test Suite 'CatinderUITests' passed at 2026-11-28 17:13:16.170.
+	 Executed 1 test, with 0 failures (0 unexpected) in 3.141 (3.141) seconds
+Test Suite 'CatinderUITests.xctest' passed at 2026-11-28 17:13:16.171.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 150.994 (151.009) seconds
+Test Suite 'All tests' passed at 2026-11-28 17:13:16.171.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 150.994 (151.009) seconds
+2026-11-28 17:13:16.473 xcodebuild[97756:20810067] [MT] IDETestOperationsObserverDebug: 159.965 elapsed -- Testing started completed.
+2026-11-28 17:13:16.473 xcodebuild[97756:20810067] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-28 17:13:16.473 xcodebuild[97756:20810067] [MT] IDETestOperationsObserverDebug: 159.965 sec, +159.965 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/catinder-derived/Logs/Test/Test-Catinder-2026.11.28_17-10-34-+0200.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started
